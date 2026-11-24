@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    font-family: Calibri, sans-serif;
+    background-color: white;
+    display: flex;
+}
+#kuva {
+    width: 520px;
+    height: 100vh;
+    flex-shrink: 0;
+    position: sticky;
+    top: 0;
+    background: url("kuvat/helsinki_christmas.jpg") center / cover;
+    clip-path: ellipse(100% 100% at 0 50%);
+}
+#sisalto {
+    flex: 1;
+    padding: 24px 40px 40px 20px;
+}
+h1 {
+    font-size: 35px;
+    margin: 0 0 4px 0;
+    text-align: center;
+}
+h2 {
+    font-size: 27px;
+    font-weight: normal;
+    margin: 0 0 31px 0;
+    text-align: center;
+}
+p {
+    font-size: 20px;
+    line-height: 1.4;
+    margin: 0 0 14px 0;
+}
+#valinta {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin: 30px 0 18px 0;
+    font-size: 20px;
+}
+select, button {
+    font-size: 20px;
+    padding: 7px 10px;
+    border: 1px solid #2f5a8a;
+    font-family: inherit;
+}
+select {
+    width: 450px;
+    background-color: #dce9f6;
+    color: #10253d;
+}
+button {
+    background-color: #3b6ea5;
+    color: white;
+    cursor: pointer;
+}
+#tulos {
+    border: 1px solid #999;
+    padding: 14px 16px;
+}
+#otsikko {
+    font-size: 22px;
+    font-weight: bold;
+}
+#selitys {
+    font-size: 18px;
+    margin: 4px 0 0 0;
+}
+#viesti {
+    font-size: 18px;
+    margin: 8px 0 0 0;
+}
+table {
+    border-collapse: collapse;
+    width: 80%;
+    font-size: 17px;
+    margin-top: 13px;
+}
+th, td {
+    border: 1px solid #888;
+    padding: 5px 8px;
+    text-align: left;
+}
+th {
+    background-color: #eee;
+}
+td.luku {
+    text-align: right;
+}

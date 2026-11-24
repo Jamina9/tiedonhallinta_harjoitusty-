@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>Helsingin rahankäyttö</title>
+    <link rel="stylesheet" href="front_css.css">
+    <script src="front_js.js" defer></script>
+</head>
+<body>
+    <div id="kuva"></div>
+    <div id="sisalto">
+        <h1>Helsingin rahankäyttö</h1>
+        <h2>Kaupungin kulutuksesta kiinnostuneille</h2>
+        <p>Oletko miettinyt, kuinka paljon Helsingin kaupunki käyttää rahaa alkoholiin, kukkiin tai talvikunnossapitoon?</p>
+
+        <div id="valinta">
+            <b>Valitse aihe:</b>
+            <select id="kysymykset">
+                <option value="1">Kaupungin kallein yksittäinen ostos</option>
+                <option value="2">Kuka on tehnyt kaupungin kalleimman ostoksen?</option>
+                <option value="3">Mitä Helsinkiläiset juo?</option>
+                <option value="4">Helsingin vuosilasku</option>
+                <option value="5">Kalleimmat kuukaudet</option>
+                <option value="6">Ulkomaiset ostokset</option>
+                <option value="7">Alkoholi, tupakka ja ruoka</option>
+                <option value="8">Kaupungin kukkabudjetti</option>
+                <option value="9">Talvikunnossapito</option>
+                <option value="10">Joulukuun suurin kuluttaja</option>
+            </select>
+            <button type="button" id="nayta">Näytä</button>
+        </div>
+
+        <div id="tulos" hidden>
+            <div id="otsikko"></div>
+            <p id="selitys"></p>
+            <p id="viesti"></p>
+            <table id="taulukko"></table>
+        </div>
+    </div>
+</body>
+</html>
