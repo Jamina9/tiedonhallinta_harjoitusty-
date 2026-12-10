@@ -4,13 +4,13 @@ body {
     background-color: white;
     display: flex;
 }
-#kuva {
+#logo {
     width: 520px;
     height: 100vh;
     flex-shrink: 0;
     position: sticky;
     top: 0;
-    background: url("kuvat/helsinki_christmas.jpg") center / cover;
+    object-fit: cover;
     clip-path: ellipse(100% 100% at 0 50%);
 }
 #sisalto {
